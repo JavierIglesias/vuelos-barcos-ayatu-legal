@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de privacidad — Vuelos Barcos AyaTu</title>
+<style>
+  :root {
+    --bg: #1b1f2a;
+    --panel: #242938;
+    --text: #eef1f8;
+    --note: #a9b1cc;
+    --accent: #5b8def;
+    --border: #454c68;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    padding: 32px 16px 64px;
+  }
+  main {
+    width: 100%;
+    max-width: 680px;
+  }
+  h1 {
+    font-size: 26px;
+    margin-bottom: 4px;
+  }
+  .updated {
+    color: var(--note);
+    font-size: 13px;
+    margin-bottom: 28px;
+  }
+  h2 {
+    font-size: 18px;
+    margin-top: 32px;
+    color: var(--text);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 6px;
+  }
+  p, li {
+    color: var(--note);
+    font-size: 15px;
+  }
+  a {
+    color: var(--accent);
+  }
+  ul {
+    padding-left: 20px;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-top: 16px;
+  }
+  footer {
+    margin-top: 40px;
+    font-size: 13px;
+    color: var(--note);
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Política de privacidad de Vuelos Barcos AyaTu</h1>
+  <div class="updated">Última actualización: 7 de diciembre de 2026</div>
+
+  <p>Esta política se aplica a la aplicación para Android <strong>Vuelos Barcos AyaTu</strong>
+    (<code>com.ayatu.vuelosbarcos</code>), desarrollada por Javier Iglesias como proyecto personal.</p>
+
+  <div class="card"><strong>Resumen:</strong> la app no tiene cuentas de usuario, ni publicidad, ni analítica,
+    ni servidores propios. Para enseñarte los aviones, los barcos y el tiempo de una zona, pide esos datos a
+    servicios públicos indicando solo las coordenadas de la zona que estás mirando. Tu historial, tus ajustes
+    y el registro de la app se guardan únicamente en tu móvil.</div>
+
+  <h2>Ubicación</h2>
+  <p>Si das permiso de ubicación, la app la usa para centrar el mapa en ti, para el modo cámara y para
+    calcular distancias. La ubicación <strong>no se guarda ni se envía a ningún servidor del desarrollador</strong>.
+    Lo único que sale del móvil son las coordenadas de la zona del mapa (o de la zona que te rodea en el modo
+    cámara), para pedir los datos de esa zona a los servicios de la lista de abajo. Esas peticiones no llevan
+    ningún identificador tuyo. El permiso es opcional: sin él, la app funciona igual moviendo el mapa a mano.</p>
+
+  <h2>Cámara</h2>
+  <p>El modo cámara muestra la imagen en directo para poner encima el nombre de los aviones y barcos a los que
+    apuntas. La imagen <strong>no se graba, no se guarda y no sale del móvil</strong>. El permiso es opcional.</p>
+
+  <h2>Servicios externos que consulta la app</h2>
+  <ul>
+    <li><strong>adsb.lol</strong> y, de reserva, <strong>airplanes.live</strong>: aviones de una zona (se envían sus coordenadas).</li>
+    <li><strong>hexdb.io</strong>: ruta, aeropuertos y datos del avión que tocas (se envía su indicativo o código).</li>
+    <li><strong>planespotters.net</strong>: foto del avión que tocas (se envía su código de transpondedor).</li>
+    <li><strong>aisstream.io</strong>: barcos de una zona, con la clave gratuita que tú obtienes en su web y pegas
+      en Ajustes (se envían la clave y las coordenadas de la zona). La clave se guarda solo en tu móvil.</li>
+    <li><strong>Open-Meteo</strong>: previsión del tiempo y del mar (se envían las coordenadas de la zona).</li>
+    <li><strong>OpenFreeMap</strong>, <strong>Esri</strong> y <strong>OpenSeaMap</strong>: imágenes del mapa
+      (se piden los trozos de mapa de la zona que ves).</li>
+  </ul>
+  <p>Todas las conexiones son cifradas (HTTPS). Cada servicio tiene su propia política de privacidad y, como
+    cualquier servidor web, puede ver la dirección IP desde la que se hace la petición.</p>
+
+  <h2>Datos que se guardan en tu móvil</h2>
+  <ul>
+    <li>El historial de los últimos aviones y barcos que has consultado.</li>
+    <li>Los ajustes de la app (mapa, filtros, capas, clave de aisstream.io).</li>
+    <li>Un registro técnico de lo que hace la app (para localizar fallos). Solo sale del móvil si tú lo
+      compartes expresamente desde la app.</li>
+  </ul>
+  <p>Todo ello se borra al desinstalar la app o al borrar sus datos. El desarrollador no tiene acceso a nada de esto.</p>
+
+  <h2>Enlace de donación (Stripe)</h2>
+  <p>La pantalla de ayuda tiene un enlace opcional para invitar a un café al desarrollador. Se abre en el
+    navegador, en la página de pago de Stripe; la app no recibe ni trata ningún dato de pago. Es una propina
+    voluntaria que no desbloquea nada.</p>
+
+  <h2>Menores</h2>
+  <p>La app no está dirigida a menores de 13 años y no recoge datos personales de nadie.</p>
+
+  <h2>Cambios en esta política</h2>
+  <p>Si la app cambia lo que hace con los datos, esta página se actualizará y cambiará su fecha.</p>
+
+  <h2>Contacto</h2>
+  <p>Para cualquier duda sobre esta política de privacidad, puedes escribir a
+    <a href="mailto:javier.iglesias10@gmail.com">javier.iglesias10@gmail.com</a>.</p>
+  <footer>Vuelos Barcos AyaTu — Javier Iglesias</footer>
+</main>
+</body>
+</html>
